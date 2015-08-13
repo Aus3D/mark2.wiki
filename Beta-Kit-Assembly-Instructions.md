@@ -19,6 +19,38 @@ Our acrylic frame is as sturdy as they come, but over-tightened screws can still
 Assemble both brackets as shown:
 ![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/z-motor-bracket-assembled.gif)
 
+### Required Components
+* Assembled Z Bracket x 2
+* M3x20mm Hex Cap Bolt x 4
+* M3 Spring Washer x 4
+* M3 Hex Nut x 4
+
+### Assembly
+Install the brackets onto the side panels. Take note that the panel with the mounting holes for the controller goes on the left, and the panel with the mounting holes for the PSU on the right.
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/main-frame-assembly1.gif)
+
+## Horizontal Panels
+### Required Components
+* Assembled Side Panel x 2
+* y-axis-front x 1
+* y-axis-rear x 1
+* frame-top-bar-front x 1
+* frame-top-bar-rear x 1
+* M3x20mm Hex Cap Bolt x 12
+* M3 Spring Washer x 12
+* M3 Hex Nut x 12
+
+### Assembly
+Attach the four horizontal panels to one of the side panels. It may be helpful to lay the side panel flat so everything stays in place.
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/horizontalPanels.PNG)
+
+Take care in the orientation of the y-axis-front and y-axis-rear panels - they are not symmetrical. When viewed from the front, the y-axis-front panel should have a notch on the right-most screw hole (pictured below). The y-axis-rear panel should have the rectangular endstop cutouts to the left.
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/horizontalPanels2.PNG)
+
+Place the remaining side panel on top of the horizontal panels, and fasten it in place.
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/horizontalPanels3.PNG)
+
+
 
 
 
