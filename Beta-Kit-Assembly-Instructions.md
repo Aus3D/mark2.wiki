@@ -3,8 +3,10 @@ First things first - thanks for your support! We appreciate your business, and h
 
 After unboxing everything, take the time to compare the included bill-of-materials (BOM) against the contents of the kit. We work hard to make sure everything you need is in the box, but it's good to double check.
 
+You'll want to peel the protective paper coating off of the acrylic before putting the printer together. Using a sharp knife or fine pair of tweezers can make it easier to separate the paper from the acrylic.
+
 ## General Notes
-Our acrylic frame is as sturdy as they come, but over-tightened screws can still cause damage. Spring washers significantly reduce the chance of damage, and ensure that bolts stay tight long after assembly. We've included enough to use throughout the frame, so be sure to use them on any acrylic pieces.
+Our acrylic frame is as sturdy as they come, but over-tightened screws can still cause damage. Spring washers significantly reduce the chance of damage, and ensure that bolts stay tight long after assembly. We've included enough to use throughout the frame, so be sure to use them on any screws going through acrylic pieces.
 
 # Section 1
 ## Z Motor Brackets
