@@ -8,7 +8,9 @@ You'll want to peel the protective paper coating off of the acrylic before putti
 ## General Notes
 Our acrylic frame is as sturdy as they come, but over-tightened screws can still cause damage. Spring washers significantly reduce the chance of damage, and ensure that bolts stay tight long after assembly. We've included enough to use throughout the frame, so be sure to use them on any screws going through acrylic pieces.
 
-# Section 1
+Test all linear bearings before using them by running them along one of the included smooth rods - sometimes they have too much grease applied internally, which can make them resistant at first. If this is the case, rinse the bearing under water briefly, dry as best as possible, and try running along the smooth rod again. Over time the grease will spread through the bearing, making them smoother - running the bearing along the rod a few times may help. Generally, after rinsing and some motion, the bearings should be smooth enough to move under gravity when the rod is held vertically.
+
+# Section 1 - Main Frame
 ## Z Motor Brackets
 ### Required Components
 * z-motor-brace x 4
@@ -52,8 +54,31 @@ Take care in the orientation of the y-axis-front and y-axis-rear panels - they a
 Place the remaining side panel on top of the horizontal panels, and fasten it in place.
 ![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/horizontalPanels3.PNG)
 
+# Section 2 - X Axis
+## X Carriage
+### Required Components
+* x-carriage-front
+* x-carriage-rear
+* LM8UU Bearing * 4
+* M3x30mm Hex Cap Bolt x 6
+* M3 Spring Washer x 6
+* M3 Hex Nut x 6
 
+### Assembly
+Insert the LM8UU bearings into the cut-outs on one of the acrylic pieces. Use the M3x30mm bolts to hold the two acrylic pieces together - for the time being, only tighten the top-most bolts.
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage1.PNG)
 
+### Required Components
+* x-carriage-mount-plate
+* x-carriage-brace-fan
+* x-carriage-brace-probe*
+* M3x15mm Hex Cap Bolt x 2
+* M3 Spring Washer x 2
+* M3 Hex Nut x 2
+
+### Assembly
+Attach the two brace pieces to the mount plate as shown. The rounded brace should be on the left (as shown).
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage2.PNG)
 
 
 
