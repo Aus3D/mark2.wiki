@@ -56,16 +56,18 @@ Place the remaining side panel on top of the horizontal panels, and fasten it in
 
 # Section 2 - X Axis
 ## X Carriage
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage-overview.PNG)
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage-overview2.PNG)
 ### Required Components
 * x-carriage-front
 * x-carriage-rear
 * LM8UU Bearing * 4
 * M3x30mm Hex Cap Bolt x 6
 * M3 Spring Washer x 6
-* M3 Hex Nut x 6
+* M3 Hex Nut x 2
 
 ### Assembly
-Insert the LM8UU bearings into the cut-outs on one of the acrylic pieces. Use the M3x30mm bolts to hold the two acrylic pieces together - for the time being, only tighten the top-most bolts.
+Insert the LM8UU bearings into the cut-outs on one of the acrylic pieces. Use the M3x30mm bolts to hold the two acrylic pieces together - for the time being, only put nuts on the top two bolts.
 ![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage1.PNG)
 
 ### Required Components
@@ -80,5 +82,11 @@ Insert the LM8UU bearings into the cut-outs on one of the acrylic pieces. Use th
 Attach the two brace pieces to the mount plate as shown. The rounded brace should be on the left (as shown).
 ![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage2.PNG)
 
+### Required Components
+* M3 Hex Nut x 4
+
+### Assembly
+Attach the front section to the section assembled earlier, as shown:
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage3.PNG)
 
 
