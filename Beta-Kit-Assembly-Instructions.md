@@ -89,4 +89,11 @@ Attach the two brace pieces to the mount plate as shown. The rounded brace shoul
 Attach the front section to the section assembled earlier, as shown:
 ![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/x-carriage3.PNG)
 
+# Section 3 - Extruder
+## Hotend + Extruder
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/extruder-assembly1.gif)
+![](https://dl.dropboxusercontent.com/u/20412569/aus3d/mk2-assembly/extruder-assembly2.gif)
+
+
+
 
