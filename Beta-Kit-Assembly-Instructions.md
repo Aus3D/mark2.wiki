@@ -1,3 +1,5 @@
+**Please note these instructions are outdated - they were work-in-progress instructions for our early beta kits. Full up-to-date instructions can be found on the Aus3D Wiki, [here](http://wiki.aus3d.com.au/Mark2_Documentation).**
+
 # Getting Started
 First things first - thanks for your support! We appreciate your business, and hope that your experience with our printer is a happy and productive one!
 
